@@ -17,6 +17,6 @@
 
 5. Import 'fastshopping.sql' file(given inside fastshopping folder)
 
-6. Run the script >>  http://localhost/fastshopping (frontend)
+6. Run the script >>  http://localhost/fastshopping 
 
 7. Link for admin Panel >>  http://localhost/fastshopping/admin
