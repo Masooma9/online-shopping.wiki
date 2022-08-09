@@ -20,3 +20,7 @@
 6. Run the script >>  http://localhost/fastshopping 
 
 7. Link for admin Panel >>  http://localhost/fastshopping/admin
+
+## Authors:
+1. Masooma Rezaie - Mohammad Ali
+2. Hania Hakimi - Mohammad Mosa
